@@ -1,0 +1,1 @@
+export { ExamplePage } from '@/src/pages/example/ui/ExamplePage'

@@ -1,0 +1,1 @@
+## this file has been created to disable pages router for FSD architecture 
